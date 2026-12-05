@@ -7,130 +7,200 @@
 persons:
   - id: richard_stromer
     name: Richard Stromer
+    food: "Pasta (vegetarisch)"
   - id: johanna_klaus
     name: Johanna Klaus
+    food: "Entenbrust"
   - id: ida_kuhn
     name: Ida Kuhn
+    food: "Lachsfilet"
   - id: marietta_otto
     name: Marietta Otto
+    food: "Entenbrust"
   - id: bella_turner
     name: Bella Turner
+    food: "Entenbrust"
   - id: lucas_hoffmann
     name: Lucas Hoffmann
+    food: "Lachsfilet"
   - id: annika_hinterberger
     name: Annika Hinterberger
-  - id: raphael
-    name: Raphael
+    food: "Pasta (vegetarisch)"
+  - id: raphael_bauer
+    name: Raphael Bauer
+    food: "Pasta (vegetarisch)"
   - id: olivia_keis
     name: Olivia Keis
+    food: "Pasta (vegetarisch)"
+    diet: "Größer Tomaten am Stück sind nicht bevorzugt"
   - id: ludwig_nagele
     name: Ludwig Nägele
+    food: "Entenbrust"
   - id: nadine_brunner
     name: Nadine Brunner
+    food: "Lachsfilet"
+    diet: "Aubergine"
   - id: stefan_klaus
     name: Stefan Klaus
+    food: "Entenbrust"
   - id: julian_ro_le
     name: Julian Rößle
+    food: "Entenbrust"
   - id: dariana_bing
     name: Dariana Bing
+    food: "Lachsfilet"
   - id: isabella_dumberger
-    name: Isabella Dumberger
+    name: Bella Dumberger
+    food: "Pasta (vegetarisch)"
   - id: alois_mayr
     name: Alois Mayr
+    food: "Entenbrust"
   - id: matthaus_kuhn
     name: Matthäus Kuhn
+    food: "Lachsfilet"
   - id: simon_brockhoff
     name: Simon Brockhoff
+    food: "Entenbrust"
   - id: sophia_dyba
     name: Sophia Dyba
+    food: "Entenbrust"
   - id: christopher_spiegel
     name: Christopher Spiegel
+    food: "Entenbrust"
   - id: annika_kuisl
     name: Annika Kuisl
+    food: "Pasta (vegetarisch)"
   - id: jonas_koch
     name: Jonas Koch
+    food: "Entenbrust"
   - id: angela_afflerbach
     name: Angela Afflerbach
+    food: "Entenbrust"
   - id: simone_stroh
     name: Simone Stroh
+    food: "Lachsfilet"
   - id: rene_wieland
     name: Rene Wieland
+    food: "Entenbrust"
   - id: helen_kuhn
     name: Helen Kuhn
+    food: "Lachsfilet"
   - id: felix_bohn
     name: Felix Bohn
+    food: "Entenbrust"
   - id: harald_geschke
     name: Harald Geschke
+    food: "Entenbrust"
   - id: aneta_strzelecka
     name: Aneta Strzelecka
+    food: "Lachsfilet"
   - id: dom_otto
     name: Dom Otto
+    food: "Lachsfilet"
   - id: paniz_salrain
     name: Paniz Salrain
+    food: "Lachsfilet"
   - id: michael_brunner
     name: Michael Brunner
+    food: "Entenbrust"
   - id: dennis_ostertag
     name: Dennis Ostertag
+    food: "Entenbrust"
   - id: eleonora_geschke
     name: Eleonora Geschke
+    food: "Lachsfilet"
   - id: richard_grafenhorst
     name: Richard Grafenhorst
+    food: "Pasta (vegetarisch)"
   - id: rouven_barra
     name: Rouven Barra
+    food: "Entenbrust"
   - id: niklas_dyba
     name: Niklas Dyba
+    food: "Entenbrust"
+    diet: "Milcheiweis, Laktose, Zwiebeln, Soja, Lecetine"
   - id: louisa_seelbach
     name: Louisa Seelbach
+    food: "Lachsfilet"
   - id: patrick_kuhn
     name: Patrick Kuhn
+    food: "Pasta (vegetarisch)"
+    diet: "Laktoseintoleranz"
   - id: antonia_rothfelder
     name: Antonia Rothfelder
+    food: "Entenbrust"
   - id: bea_eichinger
     name: Bea Eichinger
+    food: "Lachsfilet"
+    diet: "Allergisch auf Korianderblätter und Avocado"
   - id: hannes_turner
     name: Hannes Turner
+    food: "Entenbrust"
   - id: katrin_frey
     name: Katrin Frey
+    food: "Pasta (vegetarisch)"
+    diet: "Vegan"
   - id: andrea_kuhn
     name: Andrea Kuhn
+    food: "Entenbrust"
   - id: ronja_afflerbach
     name: Ronja Afflerbach
+    food: "Lachsfilet"
   - id: veronika_baumeister
     name: Veronika Baumeister
+    food: "Entenbrust"
   - id: roberto_weiand
     name: Roberto Weiand
+    food: "Entenbrust"
   - id: kathy_mayr
     name: Kathy Mayr
+    food: "Pasta (vegetarisch)"
   - id: nici
     name: Nici
+    food: "Pasta (vegetarisch)"
+    diet: "Vegan"
   - id: anna_brockhoff
     name: Anna Brockhoff
+    food: "Lachsfilet"
   - id: robin_seelbach
     name: Robin Seelbach
+    food: "Lachsfilet"
   - id: tobias_kutschker
     name: Tobias Kutschker
+    food: "Pasta (vegetarisch)"
   - id: edmund_stroh
     name: Edmund Stroh
+    food: "Entenbrust"
   - id: rudi_kuhn
     name: Rudi Kuhn
+    food: "Lachsfilet"
   - id: pauline_vogtle
     name: Pauline Vögtle
+    food: "Pasta (vegetarisch)"
   - id: laura_kutschker
     name: Laura Kutschker
+    food: "Entenbrust"
   - id: maximilian_betzinger
     name: Maximilian Betzinger
+    food: "Entenbrust"
   - id: raphael_kuhn
     name: Raphael Kuhn
+    food: "Pasta (vegetarisch)"
   - id: henning_afflerbach
     name: Henning Afflerbach
+    food: "Entenbrust"
   - id: juliana_gai_mayer
     name: Juliana Gaißmayer
+    food: "Pasta (vegetarisch)"
   - id: katharina_geck
     name: Katharina Geck
+    food: "Lachsfilet"
   - id: jonas_geschke
     name: Jonas Geschke
+    food: "Entenbrust"
   - id: maria_kuhn
     name: Maria Kuhn
+    food: "Lachsfilet"
 
 relations:
   - between: [richard_stromer, bea_eichinger]
@@ -167,7 +237,7 @@ relations:
     weight: 8
   - between: [annika_hinterberger, christopher_spiegel]
     weight: 10
-  - between: [raphael, katrin_frey]
+  - between: [raphael_bauer, katrin_frey]
     weight: 10
   - between: [katrin_frey, isabella_dumberger]
     weight: 10
@@ -305,35 +375,35 @@ relations:
 tables:
   - id: t1
     name: Table 1
-    min: 7
+    min: 4
     max: 10
   - id: t2
     name: Table 2
     min: 7
     max: 10
-  - id: t3
+  - id: t4
     name: Table 3
     min: 7
     max: 10
-  - id: t4
+  - id: t7
     name: Table 4
-    min: 7
+    min: 8
     max: 10
-  - id: t5
+  - id: t3
     name: Table 5
     min: 7
     max: 10
-  - id: t6
-    name: Table 6
-    min: 8
-    max: 10
-  - id: t7
-    name: Table 7
-    min: 8
-    max: 10
   - id: t8
+    name: Table 6
+    min: 7
+    max: 10
+  - id: t5
+    name: Table 7
+    min: 7
+    max: 10
+  - id: t6
     name: Table 8
-    min: 4
+    min: 8
     max: 10
 
 fixedTables:
@@ -348,7 +418,7 @@ fixedTables:
       - harald_geschke
   - tableId: t5
     persons:
-      - raphael
+      - raphael_bauer
       - isabella_dumberger
       - rene_wieland
       - paniz_salrain
@@ -379,7 +449,7 @@ fixedTables:
       - andrea_kuhn
       - ida_kuhn
       - raphael_kuhn
-  - tableId: t8
+  - tableId: t1
     persons:
       - jonas_geschke
       - maria_kuhn

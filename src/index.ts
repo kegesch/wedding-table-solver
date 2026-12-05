@@ -3,6 +3,7 @@ import { Command } from "commander";
 import { loadProblem, ConfigError } from "./loader.js";
 import { solve } from "./solver.js";
 import { formatSolution, formatDebug } from "./format.js";
+import { exportCsv, CSV_BOM } from "./export.js";
 
 const program = new Command();
 
@@ -30,6 +31,10 @@ program
 		"--min-weight <weight>",
 		"minimum relation weight to include (relations with lower weight are ignored)",
 	)
+	.option(
+		"--export",
+		"write the seating plan to seating-plan.csv (name, 1-indexed table number)",
+	)
 	.action(
 		async (
 			config: string,
@@ -38,6 +43,7 @@ program
 				timeLimit: string;
 				gap: string;
 				minWeight?: string;
+				export: boolean;
 			},
 		) => {
 			let text: string;
@@ -88,6 +94,23 @@ program
 
 			if (opts.debug) console.log(formatDebug(problem, solution));
 			else console.log(formatSolution(problem, solution));
+
+			if (
+				opts.export &&
+				!solution.provenInfeasible &&
+				solution.unseated.length === 0
+			) {
+				const csv = exportCsv(problem, solution);
+				try {
+					await Bun.write("seating-plan.csv", CSV_BOM + csv);
+				} catch (e) {
+					fatal(
+						`Could not write seating-plan.csv: ${(e as Error).message}`,
+					);
+				}
+				const count = csv.trimEnd().split("\n").length - 1;
+				console.error(`Wrote seating-plan.csv (${count} guests).`);
+			}
 
 			// Exit non-zero when the result is unusable, so scripts can detect it.
 			if (solution.provenInfeasible || solution.unseated.length > 0)

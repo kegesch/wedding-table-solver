@@ -1,0 +1,69 @@
+id,name,surname,status,food_choice,dietary_restrictions,booking_id
+09dad938-5cf1-4549-8ddc-e6891a92de71,Richard,Stromer,Accepted,vegetarian,,33
+0a9c9f7c-8f35-4d9d-9faa-c5d8ee85fd0a,Johanna,Klaus,Accepted,meat,,35
+0ca1f393-b00e-4bf0-8c49-d010e2576192,Ida,Kuhn,Accepted,fish,,2
+16f3a9fb-fbe5-41e4-b93a-cb9fa654964e,Marietta,Otto,Accepted,meat,,15
+17025309-0ef3-4795-9bee-0e2c30b0b627,Bella,Turner,Accepted,meat,,17
+19e0dab6-96fd-4b1a-9d39-aa8ef845aaca,Lucas,Hoffmann,Accepted,fish,,7
+1fdd2f86-74b6-49a3-884f-15a5b4a31356,Annika,Hinterberger,Accepted,vegetarian,,10
+2079db7a-48ef-468b-bf25-dfe0806fa080,Raphael,,Accepted,vegetarian,,19
+2120f6ca-7334-49a0-b493-47b0aa9ee97f,Olivia,Keis,Accepted,vegetarian,"Größer Tomaten am Stück sind nicht bevorzugt ",1
+21b511d5-4ad8-4ae3-b4fe-f534a7a4ecb2,Ludwig,Nägele,Accepted,meat,,14
+3134a54e-424e-40af-aae2-1084dcd5fcd9,Nadine,Brunner,Accepted,fish,Aubergine,34
+32f1d736-8c05-4b14-aba5-caec18df6ab5,Stefan,Klaus,Accepted,meat,,35
+3f5a7483-042c-429c-b0f1-f7a9b863dcab,Julian,Rößle,Accepted,meat,,13
+45c8371c-c0be-4ebf-b10e-ef869757387e,Dariana,Bing,Accepted,fish,,11
+543bba9a-40b8-47b2-9bd8-c66c55cf106a,Isabella,Dumberger,Accepted,vegetarian,,18
+555eaa30-cc2b-46b5-b635-6c65570f52cd,Lilia,Rennich,Declined,,,28
+56dfccfb-b000-41c5-9dda-3b49b61a0895,Alois,Mayr,Accepted,meat,,30
+59fdd7a9-0cb2-4151-a1b1-27cfa85612d2,Matthäus,Kuhn,Accepted,fish,,31
+5de0a199-323f-4388-bd41-4a576b91ca21,Alexander,Rennich,Declined,,,29
+65372ee6-5ef5-4def-9628-424b208a4f9d,Simon,Brockhoff,Accepted,meat,,12
+67fe5fd4-50ae-406b-979f-396be55be4b6,Sophia,Dyba,Accepted,meat,,6
+68935ac9-81e4-4c8b-a36f-7bf5f6c79ebb,Christopher,Spiegel,Accepted,meat,,10
+69b3592a-9a5b-467a-9fb7-cf6fca87f88b,Annika,Kuisl,Accepted,vegetarian,,21
+6de98022-0b3b-4612-9d56-06c157ed6305,Jonas,Koch,Accepted,meat,,5
+6fb9fce5-411e-472a-9e55-59499a402f8a,Angela,Afflerbach,Accepted,meat,,23
+7072d3c4-2028-42c0-8958-959895ee5982,Simone,Stroh,Accepted,fish,,16
+7823f6b5-550f-462e-923e-9aeb384e6a83,Rene,Wieland,Accepted,meat,,22
+78da1b41-d2c7-4600-8ef6-f0f17172594a,Helen,Kuhn,Accepted,fish,,1
+79346b63-b485-4351-9ec5-21c8c4f13e8a,Jörg,Schramm,Declined,,,27
+7cd0c9d7-54e2-401c-af32-c10137291534,Felix,Bohn,Accepted,meat,,32
+84b33769-1fb5-4b0c-a8c3-dfc42f3c8c33,Harald,Geschke,Accepted,meat,,3
+875e7ba5-47c1-43b1-a172-89445816bc21,Aneta,Strzelecka,Accepted,fish,,5
+87fc5609-1c69-41ef-9146-bfb21796fd94,Angela,Schramm,Declined,,,27
+888dc00a-ca9a-47ff-a711-b1293c89473b,Dom,Otto,Accepted,fish,,15
+8bd9a346-688a-458c-85f1-1cc50d4056e6,Paniz,Salrain,Accepted,fish,,20
+91155208-d08e-416e-a007-6ea0e19072cc,Michael,Brunner,Accepted,meat,,34
+9589f936-b874-41d3-9fb5-9075c53aead4,Dennis,Ostertag,Accepted,meat,,9
+965009fc-afcf-4b57-b55a-35d9c14edb34,Eleonora,Geschke,Accepted,fish,,3
+9aaf02f5-9bfc-45fc-8b34-aa99e165c92c,Richard,Grafenhorst,Accepted,vegetarian,,21
+9b9267fa-da67-4d7d-9d52-daa16feb1ddf,Rouven,Barra,Accepted,meat,,8
+9d0cff8b-da2c-4673-a140-f71922e8b89f,Niklas,Dyba,Accepted,meat,"Milcheiweis, Laktose, Zwiebeln, Soja, Lecetine",6
+a5a57a60-5637-420c-8199-629acc84f74f,Johann,Rennich,Declined,,,28
+a5b86684-3944-4857-88e7-4daab9c3b77e,Louisa,Seelbach,Accepted,fish,,25
+aa62262f-ecee-4583-b0ab-1537488f5ab7,Patrick,Kuhn,Accepted,vegetarian,Laktoseintoleranz,1
+aa821e2d-63af-44a4-b529-1f720ae0fcee,Antonia,Rothfelder,Accepted,meat,,14
+ab72d9d7-6961-4d76-a281-fc7814d1a67c,Bea," Eichinger",Accepted,fish,Allergisch auf Korianderblätter und Avocado,33
+ae316e26-447f-4cb1-89c4-280a31b4d3a7,Hannes,Turner,Accepted,meat,,17
+af362037-6723-4bdf-8c2d-5f50959796df,Katrin,Frey,Accepted,vegetarian,"Vegan ",19
+af9dfd78-68bc-4338-ae16-782320859969,Andrea,Kuhn,Accepted,meat,,31
+b8b50b8b-def4-402c-85e0-6930c37c91da,Ronja,Afflerbach,Accepted,fish,,24
+c4b96509-18f5-441d-ad63-369ad8101c6b,Veronika,Baumeister,Accepted,meat,,13
+c9bf6735-0cf7-424e-b400-ba261b83e258,Anna,,Declined,,,29
+ccdf9e20-cc04-42bf-937c-15f77c7bddb4,Roberto,Weiand,Accepted,meat,,11
+cd2641f8-44b2-47bc-ab41-a7fc8e34e6ad,Kathy,Mayr,Accepted,vegetarian,,30
+cdad740f-b345-4fa4-bc52-ba3d7efc9248,Nici," ",Accepted,vegetarian,Vegan,18
+d46b7742-22c7-4e28-af19-c44a3f3a766d,Anna,Brockhoff,Accepted,fish,,12
+d5dfc2de-2ebd-492f-b891-a97a8d7fd6d5,Michael,Rennich,Declined,,,28
+d6f36fc3-dde1-49fc-abbd-31353a9a0166,Robin,Seelbach,Accepted,fish,,25
+dde5d1a7-30b7-4e8d-b0d7-59a1630f1cbe,Tobias,Kutschker,Accepted,vegetarian,,4
+e2d55e30-bce3-45ba-8f48-f50ce831fbc8,Edmund,Stroh,Accepted,meat,,16
+e2e8fc4e-3526-4eb9-97a1-599211108109,Rudi,Kuhn,Accepted,fish,,1
+e3bc1675-0057-4eba-8b30-b424de75bfb9,Pauline,Vögtle,Accepted,vegetarian,,7
+ea3fb61d-f288-4139-9d25-c3fbc8955d04,Laura,Kutschker,Accepted,meat,,4
+ee6b1bdd-4f80-451f-87e1-75ef7b1b4ce0,"Maximilian ",Betzinger,Accepted,meat,,26
+f2bdfdd2-2e56-4b12-b17d-27b114176c39,Raphael,Kuhn,Accepted,vegetarian,,31
+f972341f-d4ff-413e-bd8c-22bc0fc74f4b,Henning,Afflerbach,Accepted,meat,,23
+f9823bd8-6a50-41f4-b0bd-d904188a0301,Juliana,Gaißmayer,Accepted,vegetarian,,22
+ff0d8e1f-a432-47d4-b9cf-68df703f091f,Katharina,Geck,Accepted,fish,,26

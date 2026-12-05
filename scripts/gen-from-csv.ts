@@ -8,6 +8,8 @@
 //   dietary_restrictions,booking_id).
 // - Guests sharing a booking_id get a mutual relation (they booked together).
 // - The wedding couple is added explicitly with a stronger relation.
+// - food_choice / dietary_restrictions are carried onto each person as
+//   `food` / `diet` so the CLI can aggregate them for catering.
 //
 // Tunable weights:
 import { parse } from "csv-parse/sync";
@@ -75,6 +77,8 @@ function main() {
 		id: string;
 		name: string;
 		booking?: string;
+		food?: string;
+		diet?: string;
 	}
 	const persons: P[] = [];
 	const nonAccepted: string[] = [];
@@ -88,6 +92,8 @@ function main() {
 			id: slug,
 			name: full,
 			booking: (r.booking_id || "").trim(),
+			food: (r.food_choice || "").trim() || undefined,
+			diet: (r.dietary_restrictions || "").trim() || undefined,
 		});
 		if ((r.status || "").trim() !== "Accepted") nonAccepted.push(full);
 	}
@@ -144,7 +150,11 @@ function main() {
 	);
 	L.push("");
 	L.push("persons:");
-	for (const p of persons) L.push(`  - id: ${p.id}\n    name: ${p.name}`);
+	for (const p of persons) {
+		L.push(`  - id: ${p.id}\n    name: ${p.name}`);
+		if (p.food) L.push(`    food: ${JSON.stringify(p.food)}`);
+		if (p.diet) L.push(`    diet: ${JSON.stringify(p.diet)}`);
+	}
 	L.push("");
 	L.push("relations:");
 	for (const r of rels)

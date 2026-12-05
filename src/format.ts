@@ -54,6 +54,11 @@ export function formatSolution(problem: Problem, sol: Solution): string {
 		lines.push("");
 	}
 
+	const catering = formatCatering(sol);
+	if (catering) {
+		lines.push(catering, "");
+	}
+
 	const satisfied = sol.relations.filter(
 		(r) => r.weight > 0 === r.together,
 	).length;
@@ -153,6 +158,87 @@ export function formatDebug(problem: Problem, sol: Solution): string {
 	} else if (sol.relations.some((r) => r.weight !== 0)) {
 		lines.push(green("Every weighted relation was satisfied."));
 	}
+
+	const catering = formatCatering(sol);
+	if (catering) lines.push("", catering);
+	return lines.join("\n");
+}
+
+// --- catering aggregation ---
+
+/** Split a free-text diet field into individual restrictions (comma-separated). */
+function splitRestrictions(diet: string): string[] {
+	return diet
+		.split(",")
+		.map((s) => s.trim())
+		.filter((s) => s.length > 0);
+}
+
+function countBy(items: string[]): Map<string, number> {
+	const m = new Map<string, number>();
+	for (const it of items) m.set(it, (m.get(it) ?? 0) + 1);
+	return m;
+}
+
+/** Entries sorted by count (desc), then alphabetically. */
+function sortedByCount(m: Map<string, number>): [string, number][] {
+	return [...m.entries()].sort(
+		(a, b) => b[1] - a[1] || a[0].localeCompare(b[0]),
+	);
+}
+
+/**
+ * Food-choice and dietary-restriction summary for the catering team:
+ * totals across all guests plus a breakdown per table.
+ */
+function formatCatering(sol: Solution): string {
+	const guests = sol.assignments.flatMap((a) => a.persons);
+	if (!guests.some((p) => p.food || p.diet)) return "";
+
+	const lines: string[] = [];
+	lines.push(bold("── Catering ──"));
+
+	const foodCounts = countBy(
+		guests.filter((p) => p.food).map((p) => p.food!),
+	);
+	const noFood = guests.filter((p) => !p.food).length;
+	const foodOrder = new Map(
+		sortedByCount(foodCounts).map(([f], i) => [f, i] as const),
+	);
+
+	lines.push(`Food choices (${guests.length} guests):`);
+	for (const [food, n] of sortedByCount(foodCounts)) lines.push(`  ${food}: ${n}`);
+	if (noFood > 0) lines.push(dim(`  no choice recorded: ${noFood}`));
+
+	const restricted = guests.filter(
+		(p) => p.diet && splitRestrictions(p.diet).length > 0,
+	);
+	if (restricted.length > 0) {
+		lines.push("", `Dietary restrictions (${restricted.length} guests):`);
+		for (const [r, n] of sortedByCount(
+			countBy(restricted.flatMap((p) => splitRestrictions(p.diet!))),
+		))
+			lines.push(`  ${r}: ${n}`);
+	}
+
+	lines.push("", "Per table:");
+	for (const a of sol.assignments) {
+		const perTable = [...countBy(a.persons.filter((p) => p.food).map((p) => p.food!))]
+			.sort(
+				(x, y) =>
+					(foodOrder.get(x[0]) ?? Infinity) - (foodOrder.get(y[0]) ?? Infinity),
+			)
+			.map(([f, n]) => `${f} ${n}`)
+			.join(", ");
+		lines.push(`  ${a.table.name} (${a.persons.length}): ${perTable || dim("no food data")}`);
+		for (const p of a.persons) {
+			if (!p.diet) continue;
+			const rs = splitRestrictions(p.diet);
+			if (rs.length === 0) continue;
+			lines.push(`    ${p.name}: ${rs.join(", ")}`);
+		}
+	}
+
 	return lines.join("\n");
 }
 

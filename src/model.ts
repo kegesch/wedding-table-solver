@@ -4,6 +4,10 @@
 export interface Person {
 	id: string;
 	name: string;
+	/** Meal choice as recorded in the guest export (e.g. meat, fish, vegetarian). */
+	food?: string;
+	/** Dietary restrictions, free text; multiple entries comma-separated. */
+	diet?: string;
 }
 
 /**

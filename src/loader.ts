@@ -74,7 +74,13 @@ export function loadProblem(text: string): Problem {
 				personIds.add(id);
 				const name =
 					typeof p["name"] === "string" && p["name"].length ? p["name"] : id;
-				persons.push({ id, name });
+				const optStr = (field: string): string | undefined => {
+					const v = p[field];
+					if (typeof v !== "string") return undefined;
+					const t = v.trim();
+					return t.length ? t : undefined;
+				};
+				persons.push({ id, name, food: optStr("food"), diet: optStr("diet") });
 			});
 		});
 	}

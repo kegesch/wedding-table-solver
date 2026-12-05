@@ -10,3 +10,7 @@ bun.lockb
 # Excluded for privacy — it contains real names and dietary needs.
 # Remove this line if your repo is private and you want it tracked.
 #wedding.yaml
+
+guests-export.csv
+# Generated seating plan export (contains real guest names).
+seating-plan.csv

@@ -27,6 +27,8 @@ The config is a YAML file with five sections (`settings` and `fixedTables` are o
 persons:          # every guest; `id` is the handle used in relations
   - id: alice
     name: Alice Anderson
+    food: vegetarian     # optional: meal choice, free text (shown in catering summary)
+    diet: Vegan          # optional: dietary restrictions, comma-separated free text
   - id: bob
     name: Bob Brown
 
@@ -101,12 +103,18 @@ seat-plan <config> [options]
   -d, --debug             explain the solution in detail
   -t, --time-limit <sec>  max solve time in seconds; 0 = no limit (default 30)
   -g, --gap <ratio>       optimality gap, e.g. 0.02 = 2% (default 0)
+  --export                write the seating plan to seating-plan.csv
+                          (columns: name, 1-indexed table number)
 ```
 
 ## Output
 
 By default it prints one block per table with its guests, the total score, and
-how many relations were satisfied. With `--debug` it additionally shows the
+how many relations were satisfied. When persons carry `food` / `diet` fields,
+a **Catering** section is appended: the count of each food choice, each dietary
+restriction (comma-separated entries are counted individually), the same counts
+per table, and the restricted guests named per table — ready to hand to the
+catering team. With `--debug` it additionally shows the
 problem summary, the model size, the solver status, the optimistic upper bound,
 every relation's outcome (✓ satisfied / ✗ not, with what was wanted), and a
 **Trade-offs** section listing exactly which desired-together pairs were split
